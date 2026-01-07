@@ -1,0 +1,63 @@
+<!-- Primero cards-->
+            <div class="row"> <!-- este es fila de las primeras card-->
+                <div class="col-md-3"> <!-- estas con las columnas de las cards-->
+                    <div class="card" style="width: 18ram;">
+                        <img class="img-fluid" src="./img/1.webp" alt="">
+                        <div class="card-body"
+                            <h1> 8.900</h1>
+                            <h5>BBQ Crunch</h5>
+                            <p>1 Sandwich BBQ Crunch (1 Filete de pollo apanado)</p>
+                        </div>
+                        <div class="p-3" style="text-align: center;" >
+                            <a href="" class="btn btn-danger" style="width:15rem; font-size: 1rem;">comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card">
+                        <img class="img-fluid" src="./img/1.webp" alt="">
+                        <div class="card-body">
+                            <h2>8.900</h2>
+                            <h1>BBQ Crunch</h1>
+                            <p>1 Sandwich BBQ Crunch (1 Filete de pollo apanado)</p>
+                        </div>
+                        <div class="p-3" >
+                            <a class="btn btn-danger" href="#" >comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- segunda fila de cards-->
+             
+            <div class="row"> <!-- este es fila de las primeras card-->
+                <div class="col-md-3"> <!-- estas con las columnas de las cards-->
+                    <div class="card">
+                        <img class="img-fluid" src="./img/1.webp" alt="">
+                        <div class="card-body">
+                            <h2>8.900</h2>
+                            <h1>BBQ Crunch</h1>
+                            <p>1 Sandwich BBQ Crunch (1 Filete de pollo apanado)</p>
+                        </div>
+                        <div class="row">
+                            <a href="" class="btn btn-danger">comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card">
+                        <img class="img-fluid" src="./img/1.webp" alt="">
+                        <div class="card-body">
+                            <h2>8.900</h2>
+                            <h1>BBQ Crunch</h1>
+                            <p>1 Sandwich BBQ Crunch (1 Filete de pollo apanado)</p>
+                        </div>
+                        <div class="row">
+                            <a href="" class="btn btn-danger">comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
